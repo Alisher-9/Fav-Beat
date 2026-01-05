@@ -1,0 +1,19 @@
+.signIn {
+    margin-block: 100px;
+}
+
+.signIn .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.signIn .logo_link {
+    transform: scale(1.2);
+    margin-bottom: 30px;
+}
+
+.in_title {
+    /* color: white; */
+}
